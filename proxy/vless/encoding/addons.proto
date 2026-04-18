@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package runtimed.proxy.vless.encoding;
+option csharp_namespace = "Runtimed.Proxy.Vless.Encoding";
+option go_package = "github.com/xtls/runtimed-core/proxy/vless/encoding";
+option java_package = "com.runtimed.proxy.vless.encoding";
+option java_multiple_files = true;
+
+message Addons {
+  string Flow = 1;
+  bytes Seed = 2;
+}

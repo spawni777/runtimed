@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+package runtimed.transport.internet.finalmask.xicmp;
+option csharp_namespace = "Runtimed.Transport.Internet.Finalmask.Xicmp";
+option go_package = "github.com/xtls/runtimed-core/transport/internet/finalmask/xicmp";
+option java_package = "com.runtimed.transport.internet.finalmask.xicmp";
+option java_multiple_files = true;
+
+message Config {
+  string ip = 1;
+  int32 id = 2;
+}
+

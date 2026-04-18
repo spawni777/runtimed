@@ -1,0 +1,24 @@
+syntax = "proto3";
+
+package runtimed.core.app.observatory.command;
+option csharp_namespace = "Runtimed.Core.App.Observatory.Command";
+option go_package = "github.com/xtls/runtimed-core/app/observatory/command";
+option java_package = "com.runtimed.core.app.observatory.command";
+option java_multiple_files = true;
+
+import "app/observatory/config.proto";
+
+message GetOutboundStatusRequest {
+}
+
+message GetOutboundStatusResponse {
+  runtimed.core.app.observatory.ObservationResult status = 1;
+}
+
+service ObservatoryService {
+  rpc GetOutboundStatus(GetOutboundStatusRequest)
+      returns (GetOutboundStatusResponse) {}
+}
+
+
+message Config {}
