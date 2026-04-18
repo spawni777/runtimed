@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+package runtimed.proxy.vmess.inbound;
+option csharp_namespace = "Runtimed.Proxy.Vmess.Inbound";
+option go_package = "github.com/xtls/runtimed-core/proxy/vmess/inbound";
+option java_package = "com.runtimed.proxy.vmess.inbound";
+option java_multiple_files = true;
+
+import "common/protocol/user.proto";
+
+message DetourConfig {
+  string to = 1;
+}
+
+message DefaultConfig {
+  uint32 level = 2;
+}
+
+message Config {
+  repeated runtimed.common.protocol.User user = 1;
+  DefaultConfig default = 2;
+}

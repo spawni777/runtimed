@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+package runtimed.proxy.vless.outbound;
+option csharp_namespace = "Runtimed.Proxy.Vless.Outbound";
+option go_package = "github.com/xtls/runtimed-core/proxy/vless/outbound";
+option java_package = "com.runtimed.proxy.vless.outbound";
+option java_multiple_files = true;
+
+import "common/protocol/server_spec.proto";
+
+message Config {
+  runtimed.common.protocol.ServerEndpoint vnext = 1;
+}

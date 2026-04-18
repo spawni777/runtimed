@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+package runtimed.transport.internet.finalmask.header.srtp;
+option csharp_namespace = "Runtimed.Transport.Internet.Finalmask.Header.Srtp";
+option go_package = "github.com/xtls/runtimed-core/transport/internet/finalmask/header/srtp";
+option java_package = "com.runtimed.transport.internet.finalmask.header.srtp";
+option java_multiple_files = true;
+
+message Config {}
