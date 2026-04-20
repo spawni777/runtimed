@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package runtimed.app.dispatcher;
+option csharp_namespace = "Runtimed.App.Dispatcher";
+option go_package = "runtimed.local/core/module-v1/app/dispatcher";
+option java_package = "com.runtimed.app.dispatcher";
+option java_multiple_files = true;
+
+message SessionConfig {
+  reserved 1;
+}
+
+message Config {
+  SessionConfig settings = 1;
+}

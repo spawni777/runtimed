@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+package runtimed.common.net;
+option csharp_namespace = "Runtimed.Common.Net";
+option go_package = "runtimed.local/core/module-v1/common/net";
+option java_package = "com.runtimed.common.net";
+option java_multiple_files = true;
+
+import "common/net/network.proto";
+import "common/net/address.proto";
+
+// Endpoint of a network connection.
+message Endpoint {
+  Network network = 1;
+  IPOrDomain address = 2;
+  uint32 port = 3;
+}

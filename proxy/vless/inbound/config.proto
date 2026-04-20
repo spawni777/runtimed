@@ -1,0 +1,29 @@
+syntax = "proto3";
+
+package runtimed.proxy.vless.inbound;
+option csharp_namespace = "Runtimed.Proxy.Vless.Inbound";
+option go_package = "runtimed.local/core/module-v1/proxy/vless/inbound";
+option java_package = "com.runtimed.proxy.vless.inbound";
+option java_multiple_files = true;
+
+import "common/protocol/user.proto";
+
+message Fallback {
+  string name = 1;
+  string alpn = 2;
+  string path = 3;
+  string type = 4;
+  string dest = 5;
+  uint64 xver = 6;
+}
+
+message Config {
+  repeated runtimed.common.protocol.User clients = 1;
+  repeated Fallback fallbacks = 2;
+
+  string decryption = 3;
+  uint32 xorMode = 4;
+  int64 seconds_from = 5;
+  int64 seconds_to = 6;
+  string padding = 7;
+}

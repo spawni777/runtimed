@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+package runtimed.app.version;
+option csharp_namespace = "Runtimed.App.Version";
+option go_package = "runtimed.local/core/module-v1/app/version";
+option java_package = "com.runtimed.app.version";
+option java_multiple_files = true;
+
+
+message Config {
+  string core_version = 1;
+  string min_version = 2;
+  string max_version = 3;
+}

@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+package runtimed.proxy.hysteria;
+option csharp_namespace = "Runtimed.Proxy.Hysteria";
+option go_package = "runtimed.local/core/module-v1/proxy/hysteria";
+option java_package = "com.runtimed.proxy.hysteria";
+option java_multiple_files = true;
+
+import "common/protocol/server_spec.proto";
+import "common/protocol/user.proto";
+
+message ClientConfig {
+  int32 version = 1;
+  runtimed.common.protocol.ServerEndpoint server = 2;
+}
+
+message ServerConfig {
+  repeated runtimed.common.protocol.User users = 1;
+}

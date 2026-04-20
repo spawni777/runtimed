@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package runtimed.transport.internet.finalmask.xdns;
+option csharp_namespace = "Runtimed.Transport.Internet.Finalmask.Xdns";
+option go_package = "runtimed.local/core/module-v1/transport/internet/finalmask/xdns";
+option java_package = "com.runtimed.transport.internet.finalmask.xdns";
+option java_multiple_files = true;
+
+message Config {
+  repeated string domains = 1;
+  repeated string resolvers = 2;
+}

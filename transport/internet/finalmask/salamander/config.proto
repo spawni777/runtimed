@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package runtimed.transport.internet.finalmask.salamander;
+option csharp_namespace = "Runtimed.Transport.Internet.Finalmask.Salamander";
+option go_package = "runtimed.local/core/module-v1/transport/internet/finalmask/salamander";
+option java_package = "com.runtimed.transport.internet.finalmask.salamander";
+option java_multiple_files = true;
+
+message Config {
+  string password = 1;
+}
+
